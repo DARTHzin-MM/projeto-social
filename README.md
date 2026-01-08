@@ -15,7 +15,7 @@ Praticar:
 
 ## 🌐 Acesse o projeto
 🔗 GitHub Pages:  
-(cole aqui o link após publicar)
+[Link](https://darthzin-mm.github.io/projeto-social/)
 
 ## ⚠️ Observação sobre autoria
 Este projeto foi desenvolvido como parte de um curso de desenvolvimento web.  
